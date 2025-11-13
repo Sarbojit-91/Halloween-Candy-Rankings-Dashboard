@@ -1,3 +1,5 @@
+<img width="1516" height="852" alt="Screenshot 2024-10-05 122041" src="https://github.com/user-attachments/assets/1617de0d-a014-401e-95b9-b37ed3932ffc" />
+
 Halloween Candy Rankings Dashboard
 
 🚀🎃 Excited to share my latest Power BI dashboard! 🎃🚀
